@@ -1,0 +1,29 @@
+[package]
+name = "sui-transaction-types-core"
+version = "0.1.0"
+authors = ["Mysten Labs <build@mystenlabs.com>"]
+license = "Apache-2.0"
+publish = false
+edition = "2024"
+
+[lib]
+name = "sui_transaction_types_core"
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[features]
+default = ["std"]
+std = []
+# no_std support with alloc - for embedded environments
+alloc = []
+
+[dependencies]
+serde = { version = "1.0.144", features = ["alloc", "derive"] }
+
+[dev-dependencies]
+bcs.workspace = true
+bincode.workspace = true
+proptest.workspace = true
+expect-test.workspace = true
