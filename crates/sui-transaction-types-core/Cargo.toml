@@ -20,7 +20,7 @@ std = []
 alloc = []
 
 [dependencies]
-serde = { version = "1.0.144", features = ["alloc", "derive"] }
+serde = { version = "1.0.144", default-features = false, features = ["alloc", "derive"] }
 
 [dev-dependencies]
 bcs.workspace = true
